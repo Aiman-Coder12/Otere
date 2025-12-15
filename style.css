@@ -1,0 +1,274 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.header {
+  padding: 4rem 0;
+}
+
+.header h1 {
+  font-weight: 800;
+}
+
+.header-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.btn-dark {
+  padding: 0.75rem 1.5rem;
+}
+
+.green-bar {
+  background: #7cc47f;
+}
+
+.header {
+  padding: 80px 0;
+}
+
+.header-img {
+  max-width: 100%;
+  height: auto;
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+}
+.how-tere-works {
+  background: #fff;
+}
+
+.how-tere-works h2 {
+  letter-spacing: 1px;
+}
+.work-item {
+  max-width: 260px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #cfe8d0;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background: #7cc47f;
+}
+
+.green-circle {
+  width: 380px;          
+  height: 380px;
+  position: absolute;
+  top: 50%;
+  left: 47%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.circle-img {
+  max-width: 70%;
+  height: auto;
+}
+.work-item {
+  position: relative;
+  z-index: 2;
+}
+
+.tere-benefits {
+  background: #fff;
+  overflow: hidden;
+}
+
+.benefit-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+  position: relative;
+  z-index: 5;
+}
+
+.benefit-img {
+  max-width: 140px;
+}
+
+.benefit-num {
+  color: #7cc47f;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.benefits-mobile {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.benefits-mobile img {
+  max-width: 260px;
+}
+
+.step-2 {
+  margin-top: 220px;
+}
+
+footer p {
+  line-height: 1.6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 991px) {
+  .benefits-mobile {
+    display: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 991px) {
+  .green-circle {
+    position: static;
+    transform: none;
+    margin: 40px auto;
+  }
+
+  .how-tere-works .row {
+    min-height: auto;
+  }
+}
+
